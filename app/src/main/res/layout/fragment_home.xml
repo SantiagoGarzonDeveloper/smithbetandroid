@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.home.HomeFragment">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:title="SmithBet"/>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/statusToggleGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+            <Button style="?attr/materialButtonOutlinedStyle" android:id="@+id/buttonActive" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Activo"/>
+            <Button style="?attr/materialButtonOutlinedStyle" android:id="@+id/buttonFinished" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Finalizado"/>
+            <Button style="?attr/materialButtonOutlinedStyle" android:id="@+id/buttonSuspended" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Suspendido"/>
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/rafflesViewPager"
+            android:layout_width="match_parent"
+            android:layout_height="450dp" />
+
+        <TextView
+            android:id="@+id/newsHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Novedades"
+            android:textAppearance="?attr/textAppearanceHeadline6"
+            android:layout_margin="16dp"/>
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/bannersViewPager"
+            android:layout_width="match_parent"
+            android:layout_height="200dp" />
+
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

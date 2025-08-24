@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F2F7"
+    tools:context=".ui.info.InformationFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp"
+            android:text="General"
+            android:textAllCaps="true"
+            android:textColor="?android:attr/textColorSecondary" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:divider="@drawable/divider_horizontal"
+            android:orientation="vertical"
+            android:showDividers="middle">
+
+            <TextView
+                android:id="@+id/websiteLink"
+                style="@style/InfoLinkRow"
+                android:text="Sitio Web"
+                app:drawableStartCompat="@drawable/ic_globe" />
+
+            <TextView
+                android:id="@+id/aboutLink"
+                style="@style/InfoLinkRow"
+                android:text="Acerca de SmithBet"
+                app:drawableStartCompat="@drawable/ic_info" />
+
+            <TextView
+                android:id="@+id/privacyLink"
+                style="@style/InfoLinkRow"
+                android:text="Políticas de Privacidad"
+                app:drawableStartCompat="@drawable/ic_lock" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="16dp"
+            android:paddingTop="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp"
+            android:text="Redes Sociales"
+            android:textAllCaps="true"
+            android:textColor="?android:attr/textColorSecondary" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:divider="@drawable/divider_horizontal"
+            android:orientation="vertical"
+            android:showDividers="middle">
+
+            <TextView
+                android:id="@+id/instagramLink"
+                style="@style/InfoLinkRow"
+                android:text="Instagram"
+                app:drawableStartCompat="@drawable/ic_camera" />
+
+            <TextView
+                android:id="@+id/facebookLink"
+                style="@style/InfoLinkRow"
+                android:text="Facebook"
+                app:drawableStartCompat="@drawable/ic_thumb_up" />
+
+            <TextView
+                android:id="@+id/whatsappLink"
+                style="@style/InfoLinkRow"
+                android:text="WhatsApp"
+                app:drawableStartCompat="@drawable/ic_whatsapp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
